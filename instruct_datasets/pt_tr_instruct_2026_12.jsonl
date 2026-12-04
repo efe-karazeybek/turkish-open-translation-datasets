@@ -426,3 +426,49 @@
 {"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "İki ülke arasındaki ticaret müzakereleri olumlu yönde ilerledi.", "output": "As negociações comerciais entre os dois países avançaram positivamente."}
 {"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "Lembre-se de fazer backup dos seus arquivos importantes regularmente.", "output": "Önemli dosyalarınızın yedeğini düzenli olarak almayı unutmayın."}
 {"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Önemli dosyalarınızın yedeğini düzenli olarak almayı unutmayın.", "output": "Lembre-se de fazer backup dos seus arquivos importantes regularmente."}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "Você poderia me ajudar a depurar este código em Python?", "output": "Bu Python kodunu ayıklamamda bana yardım edebilir misin?"}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Bu Python kodunu ayıklamamda bana yardım edebilir misin?", "output": "Você poderia me ajudar a depurar este código em Python?"}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "O servidor caiu novamente devido ao alto tráfego.", "output": "Yüksek trafik nedeniyle sunucu yine çöktü."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Yüksek trafik nedeniyle sunucu yine çöktü.", "output": "O servidor caiu novamente devido ao alto tráfego."}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "Bom dia, tudo bem com você?", "output": "Günaydın, nasılsın?"}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Günaydın, nasılsın?", "output": "Bom dia, tudo bem com você?"}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "Com licença, onde fica a estação de metrô mais próxima?", "output": "Affedersiniz, en yakın metro istasyonu nerede?"}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Affedersiniz, en yakın metro istasyonu nerede?", "output": "Com licença, onde fica a estação de metrô mais próxima?"}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "Eu gostaria de pedir um café com leite e um pão na chapa, por favor.", "output": "Bir sütlü kahve ve tost rica edebilir miyim, lütfen."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Bir sütlü kahve ve tost rica edebilir miyim, lütfen.", "output": "Eu gostaria de pedir um café com leite e um pão na chapa, por favor."}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "Por favor, preencha este formulário com seus dados pessoais.", "output": "Lütfen bu formu kişisel bilgilerinizle doldurun."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Lütfen bu formu kişisel bilgilerinizle doldurun.", "output": "Por favor, preencha este formulário com seus dados pessoais."}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "Solicitamos o envio do relatório financeiro até o final da semana.", "output": "Mali raporun hafta sonuna kadar gönderilmesini rica ederiz."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Mali raporun hafta sonuna kadar gönderilmesini rica ederiz.", "output": "Solicitamos o envio do relatório financeiro até o final da semana."}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "O requerimento foi indeferido pela diretoria.", "output": "Talep, yönetim kurulu tarafından reddedildi."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Talep, yönetim kurulu tarafından reddedildi.", "output": "O requerimento foi indeferido pela diretoria."}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "Você está sentindo alguma dor no peito ou falta de ar?", "output": "Göğsünüzde herhangi bir ağrı veya nefes darlığı hissediyor musunuz?"}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Göğsünüzde herhangi bir ağrı veya nefes darlığı hissediyor musunuz?", "output": "Você está sentindo alguma dor no peito ou falta de ar?"}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "Tome este medicamento a cada oito horas após as refeições.", "output": "Bu ilacı yemeklerden sonra sekiz saatte bir alın."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Bu ilacı yemeklerden sonra sekiz saatte bir alın.", "output": "Tome este medicamento a cada oito horas após as refeições."}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "O paciente apresenta melhora significativa no quadro clínico.", "output": "Hastanın klinik tablosunda belirgin bir iyileşme görülmektedir."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Hastanın klinik tablosunda belirgin bir iyileşme görülmektedir.", "output": "O paciente apresenta melhora significativa no quadro clínico."}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "A aula de matemática foi cancelada devido à ausência do professor.", "output": "Matematik dersi, öğretmenin yokluğu nedeniyle iptal edildi."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Matematik dersi, öğretmenin yokluğu nedeniyle iptal edildi.", "output": "A aula de matemática foi cancelada devido à ausência do professor."}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "Os alunos devem entregar a redação até sexta-feira.", "output": "Öğrenciler kompozisyonu cuma gününe kadar teslim etmelidir."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Öğrenciler kompozisyonu cuma gününe kadar teslim etmelidir.", "output": "Os alunos devem entregar a redação até sexta-feira."}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "A universidade oferece bolsas de estudo para estudantes de destaque.", "output": "Üniversite, başarılı öğrencilere burs imkanı sunmaktadır."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Üniversite, başarılı öğrencilere burs imkanı sunmaktadır.", "output": "A universidade oferece bolsas de estudo para estudantes de destaque."}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "Quanto custa a passagem de trem para o Porto?", "output": "Porto'ya tren bileti ne kadar?"}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Porto'ya tren bileti ne kadar?", "output": "Quanto custa a passagem de trem para o Porto?"}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "Reservamos um quarto duplo com vista para o mar.", "output": "Deniz manzaralı çift kişilik bir oda ayırttık."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Deniz manzaralı çift kişilik bir oda ayırttık.", "output": "Reservamos um quarto duplo com vista para o mar."}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "O voo foi atrasado devido às condições meteorológicas adversas.", "output": "Olumsuz hava koşulları nedeniyle uçuş rötara girdi."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Olumsuz hava koşulları nedeniyle uçuş rötara girdi.", "output": "O voo foi atrasado devido às condições meteorológicas adversas."}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "A inflação subiu três pontos percentuais no último trimestre.", "output": "Son çeyrekte enflasyon üç puan arttı."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Son çeyrekte enflasyon üç puan arttı.", "output": "A inflação subiu três pontos percentuais no último trimestre."}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "Investir em ações exige paciência e análise de mercado.", "output": "Hisse senedine yatırım yapmak sabır ve piyasa analizi gerektirir."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Hisse senedine yatırım yapmak sabır ve piyasa analizi gerektirir.", "output": "Investir em ações exige paciência e análise de mercado."}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "Chover no mato molhado.", "output": "Suya tirit yemek."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Suya tirit yemek.", "output": "Chover no mato molhado."}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "Custar os olhos da cara.", "output": "Astarı yüzünden pahalıya gelmek."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Astarı yüzünden pahalıya gelmek.", "output": "Custar os olhos da cara."}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "Ficar com a pulga atrás da orelha.", "output": "İçine kurt düşmek."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "İçine kurt düşmek.", "output": "Ficar com a pulga atrás da orelha."}
+{"instruction": "Aşağıdaki Portekizce metni doğal ve akıcı Türkçeye çevir.", "input": "Enxugar gelo.", "output": "Havanda su dövmek."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Portekizce diline çevir.", "input": "Havanda su dövmek.", "output": "Enxugar gelo."}
