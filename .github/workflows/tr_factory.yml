@@ -1,0 +1,45 @@
+name: 7/24 Turkce Ceviri Veri Fabrikasi
+
+on:
+  schedule:
+    # Her 10 dakikada bir 6 dil çifti için toplam 150 cümle çifti üretir (Günde ~21.600 çift)
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: tr-translation-factory-lock
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  generate-tr-corpora:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu Cek
+        uses: actions/checkout@v4
+
+      - name: Python Kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Kutuphaneleri Yukle
+        run: pip install google-genai pydantic
+
+      - name: 6 Dil Cifti Icin Veri Uret
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python generate_tr_datasets.py
+
+      - name: Depoya Kaydet
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "Turkce Veri Botu"
+          git add datasets/ instruct_datasets/ STATS.md
+          if ! git diff --staged --quiet; then
+            git pull --rebase origin main || true
+            git commit -m "Otomatik TR veri seti guncellemesi: $(date -u +'%Y-%m-%d %H:%M')"
+            git push
+          fi
