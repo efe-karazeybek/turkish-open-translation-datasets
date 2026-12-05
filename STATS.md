@@ -1,16 +1,16 @@
 # Türkçe Açık Kaynak Çeviri & NLP Veri Fabrikası - Canlı İstatistikler
 
-- **Son Güncelleme (UTC):** `2026-12-05 02:17:48`
-- **Toplam Doğrulanmış Çeviri Çifti:** `2,124`
-- **Toplam Çift Yönlü LLM Eğitim Komutu:** `4,248`
-- **Son Döngüde Eklenen:** `+81`
+- **Son Güncelleme (UTC):** `2026-12-05 03:21:30`
+- **Toplam Doğrulanmış Çeviri Çifti:** `2,196`
+- **Toplam Çift Yönlü LLM Eğitim Komutu:** `4,392`
+- **Son Döngüde Eklenen:** `+72`
 
 ## Dil Çifti Bazında Durum
 | Kod | Dil Çifti | Toplam Benzersiz Çift | Son Eklenen | Dosya Yolu |
 | :---: | :--- | :---: | :---: | :--- |
 | `en-tr` | İngilizce ↔ Türkçe | **383** | +0 | `datasets/en_tr_2026_12.jsonl` |
-| `de-tr` | Almanca ↔ Türkçe | **388** | +21 | `datasets/de_tr_2026_12.jsonl` |
-| `es-tr` | İspanyolca ↔ Türkçe | **372** | +21 | `datasets/es_tr_2026_12.jsonl` |
-| `fr-tr` | Fransızca ↔ Türkçe | **371** | +19 | `datasets/fr_tr_2026_12.jsonl` |
+| `de-tr` | Almanca ↔ Türkçe | **412** | +24 | `datasets/de_tr_2026_12.jsonl` |
+| `es-tr` | İspanyolca ↔ Türkçe | **396** | +24 | `datasets/es_tr_2026_12.jsonl` |
+| `fr-tr` | Fransızca ↔ Türkçe | **395** | +24 | `datasets/fr_tr_2026_12.jsonl` |
 | `pt-tr` | Portekizce ↔ Türkçe | **317** | +0 | `datasets/pt_tr_2026_12.jsonl` |
-| `ar-tr` | Modern Standart Arapça ↔ Türkçe | **293** | +20 | `datasets/ar_tr_2026_12.jsonl` |
+| `ar-tr` | Modern Standart Arapça ↔ Türkçe | **293** | +0 | `datasets/ar_tr_2026_12.jsonl` |
