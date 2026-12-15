@@ -6784,3 +6784,47 @@
 {"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Buralarda önerebileceğiniz iyi bir restoran var mı?", "output": "Gibt es hier in der Nähe ein empfehlenswertes Restaurant?"}
 {"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Die Zentralbank hat beschlossen, die Zinssätze unverändert zu lassen.", "output": "Merkez Bankası faiz oranlarını sabit tutma kararı aldı."}
 {"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Merkez Bankası faiz oranlarını sabit tutma kararı aldı.", "output": "Die Zentralbank hat beschlossen, die Zinssätze unverändert zu lassen."}
+{"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Bitte laden Sie die neueste Version der Software herunter.", "output": "Yazılımın en son sürümünü indirmenizi rica ederim."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Yazılımın en son sürümünü indirmenizi rica ederim.", "output": "Bitte laden Sie die neueste Version der Software herunter."}
+{"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Könntest du mir kurz bei diesem Code-Snippet helfen?", "output": "Bu kod parçasında bana kısa yardım edebilir misin?"}
+{"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Bu kod parçasında bana kısa yardım edebilir misin?", "output": "Könntest du mir kurz bei diesem Code-Snippet helfen?"}
+{"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Es tut mir leid, ich habe den Bus verpasst.", "output": "Üzgünüm, otobüsü kaçırdım."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Üzgünüm, otobüsü kaçırdım.", "output": "Es tut mir leid, ich habe den Bus verpasst."}
+{"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Hiermit beantrage ich offiziell meinen Jahresurlaub.", "output": "Bu vesileyle yıllık iznimi resmi olarak talep ediyorum."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Bu vesileyle yıllık iznimi resmi olarak talep ediyorum.", "output": "Hiermit beantrage ich offiziell meinen Jahresurlaub."}
+{"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Bitte beachten Sie die beigefügten Unterlagen.", "output": "Ekli belgeleri dikkate almanızı rica ederiz."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Ekli belgeleri dikkate almanızı rica ederiz.", "output": "Bitte beachten Sie die beigefügten Unterlagen."}
+{"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Ich habe starke Schmerzen im unteren Rücken.", "output": "Belimde şiddetli ağrı var."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Belimde şiddetli ağrı var.", "output": "Ich habe starke Schmerzen im unteren Rücken."}
+{"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Die Anmeldung für das Sommersemester beginnt nächste Woche.", "output": "Yaz dönemi kayıtları gelecek hafta başlıyor."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Yaz dönemi kayıtları gelecek hafta başlıyor.", "output": "Die Anmeldung für das Sommersemester beginnt nächste Woche."}
+{"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Welches Fach gefällt dir in der Schule am besten?", "output": "Okulda en çok hangi dersi seviyorsun?"}
+{"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Okulda en çok hangi dersi seviyorsun?", "output": "Welches Fach gefällt dir in der Schule am besten?"}
+{"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Entschuldigung, wie komme ich zum Hauptbahnhof?", "output": "Affedersiniz, merkez tren istasyonuna nasıl gidebilirim?"}
+{"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Affedersiniz, merkez tren istasyonuna nasıl gidebilirim?", "output": "Entschuldigung, wie komme ich zum Hauptbahnhof?"}
+{"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Das Zimmer hat Blick auf das Meer.", "output": "Odanın deniz manzarası var."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Odanın deniz manzarası var.", "output": "Das Zimmer hat Blick auf das Meer."}
+{"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Die Inflation in der Eurozone ist im letzten Quartal gestunken.", "output": "Euro bölgesinde enflasyon son çeyrekte arttı."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Euro bölgesinde enflasyon son çeyrekte arttı.", "output": "Die Inflation in der Eurozone ist im letzten Quartal gestunken."}
+{"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Wir müssen die Ausgaben in diesem Monat kürzen.", "output": "Bu ay harcamaları kısmanız gerekiyor."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Bu ay harcamaları kısmanız gerekiyor.", "output": "Wir müssen die Ausgaben in diesem Monat kürzen."}
+{"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Der Server ist gestern Abend unerwartet abgestürzt.", "output": "Sunucu dün akşam beklenmedik şekilde çöktü."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Sunucu dün akşam beklenmedik şekilde çöktü.", "output": "Der Server ist gestern Abend unerwartet abgestürzt."}
+{"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Hast du schon zu Abend gegessen?", "output": "Akşam yemeğini yedin mi?"}
+{"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Akşam yemeğini yedin mi?", "output": "Hast du schon zu Abend gegessen?"}
+{"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Wir sehen uns morgen im Büro.", "output": "Yarın ofiste görüşürüz."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Yarın ofiste görüşürüz.", "output": "Wir sehen uns morgen im Büro."}
+{"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Sehr geehrte Damen und Herren, bezüglich Ihrer Anfrage...", "output": "Sayın Yetkili, başvurunuzla ilgili olarak..."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Sayın Yetkili, başvurunuzla ilgili olarak...", "output": "Sehr geehrte Damen und Herren, bezüglich Ihrer Anfrage..."}
+{"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Der Termin wurde auf nächsten Dienstag verschoben.", "output": "Randevu önümüzdeki salı gününe ertelendi."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Randevu önümüzdeki salı gününe ertelendi.", "output": "Der Termin wurde auf nächsten Dienstag verschoben."}
+{"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Trinken Sie viel Wasser und ruhen Sie sich aus.", "output": "Bol su için ve dinlenin."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Bol su için ve dinlenin.", "output": "Trinken Sie viel Wasser und ruhen Sie sich aus."}
+{"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Die Vorlesung fällt heute leider aus.", "output": "Ne yazık ki bugün ders yapılmayacak."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Ne yazık ki bugün ders yapılmayacak.", "output": "Die Vorlesung fällt heute leider aus."}
+{"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Kannst du mir deine Notizen von der gestrigen Stunde leihen?", "output": "Dünkü dersteki notlarını bana ödünç verebilir misin?"}
+{"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Dünkü dersteki notlarını bana ödünç verebilir misin?", "output": "Kannst du mir deine Notizen von der gestrigen Stunde leihen?"}
+{"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Wo kann ich hier Geld wechseln?", "output": "Burada nereden para bozdurabilirim?"}
+{"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Burada nereden para bozdurabilirim?", "output": "Wo kann ich hier Geld wechseln?"}
+{"instruction": "Aşağıdaki Almanca metni doğal ve akıcı Türkçeye çevir.", "input": "Die Aktienkurse sind heute stark gefallen.", "output": "Hisse senedi fiyatları bugün sert düştü."}
+{"instruction": "Aşağıdaki Türkçe metni doğal Almanca diline çevir.", "input": "Hisse senedi fiyatları bugün sert düştü.", "output": "Die Aktienkurse sind heute stark gefallen."}
