@@ -7888,3 +7888,5 @@
 {"instruction": "Aşağıdaki Türkçe metni doğal İspanyolca diline çevir.", "input": "Geliştirme ekibi, platformun ölçeklenebilirliğini artırmak için yeni bir mikro servis mimarisi uyguladı.", "output": "El equipo de desarrollo implementó una nueva arquitectura de microservicios para mejorar la escalabilidad de la plataforma."}
 {"instruction": "Aşağıdaki İspanyolca metni doğal ve akıcı Türkçeye çevir.", "input": "¿Te apetece tomar un café esta tarde después de terminar las reuniones?", "output": "Toplantılar bittikten sonra bu öğleden sonra kahve içmeye ne dersin?"}
 {"instruction": "Aşağıdaki Türkçe metni doğal İspanyolca diline çevir.", "input": "Toplantılar bittikten sonra bu öğleden sonra kahve içmeye ne dersin?", "output": "¿Te apetece tomar un café esta tarde después de terminar las reuniones?"}
+{"instruction": "Aşağıdaki İspanyolca metni doğal ve akıcı Türkçeye çevir.", "input": ",", "output": "-"}
+{"instruction": "Aşağıdaki Türkçe metni doğal İspanyolca diline çevir.", "input": "-", "output": ","}
